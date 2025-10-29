@@ -1,0 +1,39 @@
+<!--
+Full Name: Vin Sanjaykumar Patel
+File: index.html
+GUI Assignment: Creating an Interactive Dynamic Table
+Email: vin_patel@student.uml.edu
+Date: Oct 29, 2025
+Copyright (c) 2025 by Vin. All rights reserved. May be freely copied or
+excerpted for educational purposes with credit to the author.
+Description: It's html file for the webpage of creating interactive dynamic table.
+This has structure of input forms, and container which the multiplication table is being displayed.
+
+Citation:
+1) https://www.w3schools.com/js/default.asp
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Interactive Multiplication Table</title>
+        <link rel="stylesheet" href="css/mystyle.css"> <!--link to external CSS-->
+    </head>
+
+    <body>
+        <h2>Please enter the table ranges</h2>
+
+        <form id="table_form"> <!--Forms to collect ranged input data-->
+            <label>Minimum Column Value <input type="number" id="minColumn" value="4"></label>
+            <label>Maximum Column Value <input type="number" id="maxColumn" value="7"></label>
+            <label>Minimum Row Value <input type="number" id="minRow" value="2"></label>
+            <label>Maximum Row Value <input type="number" id="maxRow" value="12"></label>
+            <button type="button" id="generateButton"> Generate Table</button>
+            <div class="errormsg" id="error_message"></div> <!--Inline error messages place ensures no popups.-->
+        </form>
+
+        <div class="table-container" id="tableplace"></div>
+        <script src="js/mytable.js"></script> <!--link to external Javascript-->
+    </body>
+</html>
